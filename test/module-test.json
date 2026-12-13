@@ -1,0 +1,8 @@
+{
+  "views": [
+    {"view": "loudspeakers", "minModules": 1, "models": ["M402G"]}
+  ],
+  "api": [
+    {"path": "/api/racks", "keys": ["modules", "racks"]}
+  ]
+}
