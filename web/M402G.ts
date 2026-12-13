@@ -14,7 +14,7 @@
  */
 
 import type { InsertFace, Panel, PanelItem, Setting } from '../../src/modules/insert-rack';
-import { curveSvg } from '../../Parametric-EQ.WBSps.ca/web/curve';
+import { curveSvg } from '../../src/modules/eq-curve';
 
 /** The 31 centres, Hz. Why: the bands of rust/src/lib.rs (CENTRES, the ISO third octaves). */
 export const CENTRES = [20, 25, 31.5, 40, 50, 63, 80, 100, 125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600, 2000,
