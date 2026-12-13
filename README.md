@@ -17,7 +17,7 @@ Out flow `<source>.Equalized`. In LOUDSPEAKERS a GEQ takes a PA zone's flow (`wb
 (the screw below it); the loudspeakers' output takes the GEQ's.
 
 **DSP** ([`rust/`](rust), crate `wbs-graphic-eq`): each fader is a constant-Q bell (Q 2.5), the M462 family's
-section from [Variable-Filter.WBSps.ca](https://github.com/WardBeckSystems/Variable-Filter.WBSps.ca) `rbj.rs`,
+section from [Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `filter-design` `rbj.rs`,
 magnitude-matched to its analogue prototype (a cut is its boost turned upside down, exact and stable). Neighbouring
 bells overlap, so the gains they run at are **solved**: Newton steps on B·x = g (B: each bell's dB at every centre per
 dB of its gain, at the gains in hand), first on the analogue response, then on the running digital one, so each
@@ -27,7 +27,7 @@ the bells run at; read only, the face draws its curve from them). Ward-Beck-Plug
 (`repo_modules.rs`) lists it as the insert `M402G`.
 
 **Face** ([`web/M402G.ts`](web/M402G.ts), [`web/index.ts`](web/index.ts)): drawn and driven by the XTM's
-`src/modules/insert-rack.ts` (`units: 3`, the panel kit's faders); its curve is Parametric-EQ.WBSps.ca's `curve.ts`.
+`src/modules/insert-rack.ts` (`units: 3`, the panel kit's faders); its curve is the XTM shell's `src/modules/eq-curve.ts`.
 
 Test procedure and link check: [TEST.md](TEST.md).
 

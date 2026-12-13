@@ -1,7 +1,7 @@
 // Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
 //! The M402G Graphic Equalizer: 31 faders on the ISO third-octave centres, 20 Hz … 20 kHz, ±12 dB each.
 //!
-//! Each fader is a constant-Q bell (the M462 family's, Variable-Filter.WBSps.ca `rbj.rs`, magnitude-matched to its
+//! Each fader is a constant-Q bell (the M462 family's, Ward-Beck-Plugin-Core `filter-design` `rbj.rs`, magnitude-matched to its
 //! analogue prototype up to Nyquist). Neighbouring bells overlap, so a fader alone does not give its reading: the
 //! gains the bells run at are **solved** so that the response at every band's centre is that band's fader. The
 //! solve: B·x = g with B the bells' dB at the centres per dB of gain, then Newton steps on the exact response
@@ -11,9 +11,9 @@
 //! Why: a loudspeaker or a PA zone is tuned by its curve; the curve should be what the faders draw.
 
 use serde_json::{json, Map, Value};
-use wbs_variable_filter::biquad::{Cascade, Coef};
-use wbs_variable_filter::rbj::{self, Shape};
-pub use wbs_variable_filter::THIRD_OCTAVES as CENTRES;
+use wbs_filter_design::biquad::{Cascade, Coef};
+use wbs_filter_design::rbj::{self, Shape};
+pub use wbs_filter_design::THIRD_OCTAVES as CENTRES;
 
 /// The bands: 31 third octaves.
 pub const BANDS: usize = 31;
@@ -162,7 +162,7 @@ impl M402G {
             let g: [f64; BANDS] = std::array::from_fn(|j| self.faders[j]);
             newton(&g, &mut x, |x| {
                 let n = bells(x, rate, &mut c);
-                std::array::from_fn(|j| if j < top { wbs_variable_filter::biquad::db(&c[..n], CENTRES[j], rate) } else { g[j] })
+                std::array::from_fn(|j| if j < top { wbs_filter_design::biquad::db(&c[..n], CENTRES[j], rate) } else { g[j] })
             });
         }
         self.run = x;
@@ -187,7 +187,7 @@ impl M402G {
         if self.rate == 0 {
             return 0.0;
         }
-        wbs_variable_filter::biquad::db(self.cascade.coefs(), hz, self.rate as f64)
+        wbs_filter_design::biquad::db(self.cascade.coefs(), hz, self.rate as f64)
     }
 
     /// Gives the settings: IN, the 31 faders as `g1` … `g31` (dB), and `gains`, what the bells are solved to (read

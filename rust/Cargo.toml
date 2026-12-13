@@ -1,8 +1,8 @@
 # Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
 # The M402G Graphic Equalizer's DSP: 31 ISO third-octave bands (or 10 octave bands), +/-12 dB each, constant-Q bells
-# (the M462 family's, Variable-Filter.WBSps.ca rbj.rs, magnitude-matched) whose gains are solved so that the response
+# (the M462 family's, Ward-Beck-Plugin-Core filter-design rbj.rs, magnitude-matched) whose gains are solved so that the response
 # at every band's centre is its fader. Its own workspace: Ward-Beck-Plugin-Core inserts take it by git URL
-# (WBSps.ca/.cargo/config.toml points it, and the variable filter under it, at the Tap's clones).
+# (WBSps.ca/.cargo/config.toml points it, and the Plugin-Core filter-design under it, at the Tap's clones).
 #   cargo test     (in this folder)
 [package]
 name = "wbs-graphic-eq"
@@ -16,4 +16,4 @@ publish = false
 
 [dependencies]
 serde_json = "1"
-wbs-variable-filter = { git = "https://github.com/WardBeckSystems/Variable-Filter.WBSps.ca" }
+wbs-filter-design = { git = "https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core" }
