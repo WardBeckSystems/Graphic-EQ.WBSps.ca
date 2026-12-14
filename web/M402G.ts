@@ -14,6 +14,7 @@
  */
 
 import type { InsertFace, Panel, PanelItem, Setting } from '../../src/modules/insert-rack';
+import { keyName } from '../../src/modules/insert-kit';
 import { curveSvg } from '../../src/modules/eq-curve';
 
 /** The 31 centres, Hz. Why: the bands of rust/src/lib.rs (CENTRES, the ISO third octaves). */
@@ -53,7 +54,8 @@ const PANEL: Panel = {
     { kind: 'led', label: 'IN', at: [W / 2 + 22, 46], colour: 'red', meter: 'lamp' },
     { kind: 'wire', from: [W / 2 + 22, 46], to: [W / 2 + 22, 36] },
     { kind: 'push', key: 'insert', label: 'IN (lit: equalising)', at: [W / 2 + 22, 36], d: 9, colour: 'red' },
-    { kind: 'text', at: [W / 2 + 31, 32], s: 'IN', size: 2.4 },
+    // its short name letter over letter beside the key (user, 2026-12-13: every on key named as the M466's EQ / INS)
+    keyName('GEQ', [W / 2 + 22, 36]),
   ],
 };
 
