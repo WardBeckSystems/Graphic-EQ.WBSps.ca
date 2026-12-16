@@ -1,6 +1,6 @@
 # Graphic-EQ.WBSps.ca
 
-The **M402G Graphic Equalizer** of the Ward-Beck XTM (MONITORING → LOUDSPEAKERS, the GEQ rack under the PA zones;
+The **M402G Graphic Equalizer** of the Ward-Beck XTM (MONITORING → LOUDSPEAKERS, the GEQ bucket under the PA zones;
 three modules wide): 31 faders on the ISO third-octave centres, 20 Hz … 20 kHz, ±12 dB each. An insert on any flow
 (1 … 64 channels), run by the [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap). From the
 DSP Modules Audit of 2026-12-13 (2026\|59), issue
