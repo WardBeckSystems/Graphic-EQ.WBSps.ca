@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "loudspeakers", "minModules": 1, "models": ["M402G"]}
+    {"view": "loudspeakers", "tab": 2, "minModules": 3, "models": ["M402G"]}
   ],
   "api": [
     {"path": "/api/racks", "keys": ["modules", "racks"]}

@@ -1,0 +1,29 @@
+{
+  "view": "loudspeakers-2",
+  "modules": [
+    {
+      "model": "M402G",
+      "keys": 3,
+      "lit": [
+        2
+      ],
+      "dm": []
+    },
+    {
+      "model": "M402G",
+      "keys": 3,
+      "lit": [
+        2
+      ],
+      "dm": []
+    },
+    {
+      "model": "M402G",
+      "keys": 3,
+      "lit": [
+        2
+      ],
+      "dm": []
+    }
+  ]
+}
