@@ -37,11 +37,11 @@ Hold the model number M402G for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#loudspeakers-2](https://xtm.wbsps.ca/#loudspeakers-2). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-1. PUSH the bottom screw to open RECEIVER.
-2. PICK the source at RECEIVER.
-3. SET GEQ in. Its lamp lights.
-4. SET a fader to change its band.
-5. PUSH FLAT to set all faders to 0.
+1. PUSH the bottom screw. PICK the source.
+2. PUSH the screw again to close it.
+3. PUSH GEQ until its lamp lights.
+4. PUSH FLAT to set all faders to 0.
+5. SET a fader to change its band.
 6. WATCH the curve follow the faders.
 <!-- /made:use -->
 

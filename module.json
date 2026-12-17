@@ -11,11 +11,11 @@
       "engine": { "plugin": "racks", "device": "M402G.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw to open RECEIVER.",
-        "PICK the source at RECEIVER.",
-        "SET GEQ in. Its lamp lights.",
-        "SET a fader to change its band.",
+        "PUSH the bottom screw. PICK the source.",
+        "PUSH the screw again to close it.",
+        "PUSH GEQ until its lamp lights.",
         "PUSH FLAT to set all faders to 0.",
+        "SET a fader to change its band.",
         "WATCH the curve follow the faders."
       ]
     }
