@@ -9,6 +9,20 @@
 //! at +12 give +12 ± 0.5 dB from 25 Hz to 16 kHz between the centres too (DSP audit 2026-12-13, issue #126).
 //!
 //! Why: a loudspeaker or a PA zone is tuned by its curve; the curve should be what the faders draw.
+//!
+//! Build with it: 1 kHz up 6 dB on one channel.
+//!
+//! ```
+//! use serde_json::json;
+//! use wbs_graphic_eq::M402G;
+//!
+//! let mut eq = M402G::new();
+//! eq.set(json!({"g18": 6.0}).as_object().unwrap()).unwrap(); // g1 … g31: 20 Hz … 20 kHz
+//! let mut audio: Vec<f32> = (0..480).map(|i| (i as f32 * 0.1309).sin() * 0.1).collect();
+//! eq.process(48000, &mut [&mut audio]);
+//! assert!((eq.response_db(1000.0) - 6.0).abs() < 0.5);
+//! assert_eq!(eq.settings()["g18"], 6.0);
+//! ```
 
 use serde_json::{json, Map, Value};
 use wbs_filter_design::biquad::{Cascade, Coef};
@@ -122,6 +136,7 @@ fn bells(x: &[f64; BANDS], rate: f64, out: &mut [Coef; BANDS]) -> usize {
 
 /// The M402G insert.
 pub struct M402G {
+    /// IN: false passes the audio straight through
     pub on: bool,
     /// the faders, dB
     pub faders: [f64; BANDS],
