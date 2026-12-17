@@ -11,7 +11,8 @@
       "engine": { "plugin": "racks", "device": "M402G.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw. PICK the source.",
+        "PUSH the bottom screw.",
+        "PICK the source at RECEIVER.",
         "PUSH the screw again to close it.",
         "PUSH GEQ until its lamp lights.",
         "PUSH FLAT to set all faders to 0.",
