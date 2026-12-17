@@ -17,14 +17,15 @@ export { m402g, CENTRES } from './M402G';
 /** The three M402G (3 wide each). Why: exported for any view that shows them elsewhere. */
 export const GEQ_FACES: InsertFace[] = [1, 2, 3].map((k) => m402g(k === 1 ? 'M402G' : `M402G.${k}`));
 
-/** The GEQ rack under the LOUDSPEAKERS. Why: src/app.ts mounts it beside the zones' view in the same unit. */
+/** The GEQ rack under the LOUDSPEAKERS, a tab of its own: in APK.audio a tab holds two racks, and the zones' bay takes
+ *  its whole height. Why: src/app.ts mounts it beside the zones' view in the same unit. */
 export class GeqRackView {
   /** `before`: faces at the left of the equalizers, 1 module wide in all (the signal goes left to right). */
   constructor(private el: HTMLElement, private before: InsertFace[] = []) {}
 
   /** Draws the rack and starts its loop. */
   build(): this {
-    new InsertRack(this.el, [...this.before, ...GEQ_FACES].map((f, i) => ({ ...f, rackBreak: i === 0 })), 'GEQ').build();
+    new InsertRack(this.el, [...this.before, ...GEQ_FACES].map((f, i) => ({ ...f, rackBreak: i ? false : 'page' })), 'GEQ').build();
     return this;
   }
 }
