@@ -27,7 +27,7 @@ LOUDSPEAKERS (M402G shown), and `/api/racks` when the Tap answers.
 
 ## By hand
 
-Start the Audio Tap and open the XTM, MONITORING → LOUDSPEAKERS, the GEQ rack.
+Start the Audio Tap and open the XTM, MONITORING → LOUDSPEAKERS, the GEQ bucket.
 
 1. On an M402G pick a zone's flow on the RECEIVER (the screw below the module); `<source>.Equalized` appears.
 2. Raise one fader: the curve rises at its centre only, to the fader's reading.

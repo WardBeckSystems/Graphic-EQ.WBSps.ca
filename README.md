@@ -6,15 +6,32 @@ three modules wide): 31 faders on the ISO third-octave centres, 20 Hz … 20 kHz
 DSP Modules Audit of 2026-12-13 (2026\|59), issue
 [XTM.WBSps.ca#126](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/126) (was GEQ-31).
 
+## How to use
+
+Put it on the feed of a loudspeaker (or on any flow) at its RECEIVER, then send `<source>.Equalized` on in place of the
+source. Each fader reads true at its own frequency, also when its neighbours are up. With GEQ out, the sound passes
+unchanged.
+
+## Controls
+
 | Control | |
 |---|---|
 | curve | what the 31 bells sum to, ±15 dB, white on clear glass |
 | faders | 31, 20 · 25 · 31.5 … 16k · 20k Hz, ±12 dB; each centre reads its fader |
 | FLAT | every fader to 0 |
-| IN | in / out (out: straight through) |
+| IN (the key marked GEQ) | in / out (out: straight through) |
 
 Out flow `<source>.Equalized`. In LOUDSPEAKERS a GEQ takes a PA zone's flow (`wbs-<place>-zone-<n>`) on its RECEIVER
 (the screw below it); the loudspeakers' output takes the GEQ's.
+
+## Reuse it
+
+- **In a Rust program:** `M402G` in the crate `wbs-graphic-eq`: `new`, `set`, `process` on planar audio, 1 … 64 channels. It
+  stands alone, with no Tap. See [rust/examples/use_it.rs](rust/examples/use_it.rs).
+- **As an insert:** the id `M402G`, in the Tap and in the XTM's WebAssembly.
+- **In a page:** `m402g(id)` gives the face for any `InsertRack`.
+
+## How it works
 
 **DSP** ([`rust/`](rust), crate `wbs-graphic-eq`): each fader is a constant-Q bell (Q 2.5), the M462 family's
 section from [Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `filter-design` `rbj.rs`,
