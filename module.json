@@ -1,0 +1,23 @@
+{
+  "modules": [
+    {
+      "model": "M402G",
+      "name": "Graphic Equalizer",
+      "does": "31 BANDS OF EQUALIZER",
+      "view": "loudspeakers",
+      "archive": null,
+      "from": "M402",
+      "core": { "repo": "WardBeckSystems/Graphic-EQ.WBSps.ca", "path": "rust/src", "crate": "wbs-graphic-eq" },
+      "engine": { "plugin": "racks", "device": "M402G.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "SET GEQ in. Its lamp lights.",
+        "SET a fader to change its band.",
+        "PUSH FLAT to set all faders to 0.",
+        "WATCH the curve follow the faders."
+      ]
+    }
+  ]
+}
