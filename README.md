@@ -70,7 +70,7 @@ Out flow `<source>.Equalized`. In LOUDSPEAKERS a GEQ takes a PA zone's flow (`wb
 | M402G | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M402G | out | `wbs-rack-m402g`, named `<source>.Equalized` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m402g/g1` is `GetRacksM402gG1` and `SetRacksM402gG1`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m402g/g1` is `GetRacksM402gG1` and `SetRacksM402gG1`; by OSC, the address `/racks/m402g/g1`.
 <!-- /made:io -->
 
 ## API
