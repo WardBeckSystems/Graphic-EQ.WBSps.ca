@@ -1,9 +1,9 @@
-# Graphic-EQ.WBSps.ca
+# M402G-Graphic-EQ.WBSps.ca
 
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M402G Graphic Equalizer** | 31 BANDS OF EQUALIZER | [#loudspeakers-2](https://xtm.wbsps.ca/#loudspeakers-2) | new; from [M402](https://github.com/WardBeckSystems/MODULES.FILTERS.M402-Equalizer) | [wbs-graphic-eq](https://github.com/WardBeckSystems/Graphic-EQ.WBSps.ca/tree/main/rust/src) |
+| **M402G Graphic Equalizer** | 31 BANDS OF EQUALIZER | [#loudspeakers-2](https://xtm.wbsps.ca/#loudspeakers-2) | new; from [M402](https://github.com/WardBeckSystems/MODULES.FILTERS.M402-Equalizer) | [wbs-graphic-eq](https://github.com/WardBeckSystems/M402G-Graphic-EQ.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 The **M402G Graphic Equalizer** of the Ward-Beck XTM (MONITORING → LOUDSPEAKERS, the GEQ bucket under the PA zones, after the M417 Ambient Compensator;
@@ -172,7 +172,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-graphic-eq`](https://github.com/WardBeckSystems/Graphic-EQ.WBSps.ca/tree/main/rust/src). The code states no latency.
+Crate [`wbs-graphic-eq`](https://github.com/WardBeckSystems/M402G-Graphic-EQ.WBSps.ca/tree/main/rust/src). The code states no latency.
 
 | Public item | What it does |
 |---|---|
@@ -210,7 +210,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-graphic-eq = { git = "https://github.com/WardBeckSystems/Graphic-EQ.WBSps.ca" }
+wbs-graphic-eq = { git = "https://github.com/WardBeckSystems/M402G-Graphic-EQ.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):

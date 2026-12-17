@@ -7,7 +7,7 @@
       "view": "loudspeakers",
       "archive": null,
       "from": "M402",
-      "core": { "repo": "WardBeckSystems/Graphic-EQ.WBSps.ca", "path": "rust/src", "crate": "wbs-graphic-eq" },
+      "core": { "repo": "WardBeckSystems/M402G-Graphic-EQ.WBSps.ca", "path": "rust/src", "crate": "wbs-graphic-eq" },
       "engine": { "plugin": "racks", "device": "M402G.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
