@@ -198,7 +198,7 @@ Insert id: `M402G`, in the list `MODULES` of [`wbs-inserts`](https://github.com/
 | `const CENTRES` | [web/M402G.ts](web/M402G.ts) | The 31 centres, Hz. |
 | `m402g(id)` | [web/M402G.ts](web/M402G.ts) | Makes an M402G face with id `id`. |
 | `const GEQ_FACES` | [web/index.ts](web/index.ts) | The three M402G (3 wide each). |
-| `class GeqRackView` | [web/index.ts](web/index.ts) | The GEQ bucket under the LOUDSPEAKERS. |
+| `class GeqRackView` | [web/index.ts](web/index.ts) | The GEQ bucket under the LOUDSPEAKERS, a tab of its own: in APK.audio a tab holds two buckets, and the zones' bay takes its whole height. |
 
 The bucket shell of the XTM (`src/modules/insert-rack.ts`) draws the panel and puts `data-ir-mod="<id>"` and `data-ir-key="<setting>"` on each control. The settings on this face: `g1`, `g2`, `g3`, `g4`, `g5`, `g6`, `g7`, `g8`, `g9`, `g10`, `g11`, `g12`, `g13`, `g14`, `g15`, `g16`, `g17`, `g18`, `g19`, `g20`, `g21`, `g22`, `g23`, `g24`, `g25`, `g26`, `g27`, `g28`, `g29`, `g30`, `g31`, `flat`, `insert`.
 <!-- /made:hooks -->
